@@ -1,0 +1,9 @@
+# Nunca versionar secretos
+.env
+
+# Artefactos de Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Archivos de bloqueo temporales
+.~lock.*
